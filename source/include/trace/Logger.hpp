@@ -203,7 +203,7 @@ namespace trace {
          }
 
       private:
-         std::string mp_application_name = nullptr;
+         std::string mp_application_name;
          std::size_t m_buffer_size = s_buffer_size;
          eLogLevel m_max_log_level = eLogLevel::MAX;
 
